@@ -3,4 +3,6 @@
 * [Blocklancer Whitepaper](https://github.com/BlocklancerOrg/wiki/wiki/Blocklancer-Whitepaper)
 
 # Social
-*  [Twitter]()
+*  [Twitter](https://twitter.com/blocklancer)
+*  [Twitter](https://twitter.com/blocklancer)
+*  [Twitter](https://twitter.com/blocklancer)
