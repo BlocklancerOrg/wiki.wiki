@@ -16,28 +16,36 @@ issues involved in the Freelancing process, including but not limited to:
 
 ### Table of Contents
 
-* [Distributed Autonomous Job Market](#distributed-autonomous-job-market-(daj))
+* [Distributed Autonomous Job Market](#distributed-autonomous-job-market)
 * [The Lancer Token](#the-lancer-token)
    * [Premium Accounts](#premium-accounts)
-   * [Participate in the Tokenholder Tribunal (THT)]
-   * [The Token Holder Tribunal]
-* [Process]
-   * [Calculation of the votes]
-   * [Calculation of the distributed Fees]
-   * [Expert Tribunal]
-   * [Double vote attacks]
-   * [Scalability]
-   * [Majority Overtaking ]
-   * [ The Tokenholder Tribunal as a Game]
-   * [Can I lose anything? ]
-   * [Can I lose anything? ]
+   * [Participate in the Tokenholder Tribunal](#participate-in-the-tokenholder-tribunal)
+* [The Token Holder Tribunal](#the-token-holder-tribunal)
+   * [Process](#process)
+   * [Calculation of the votes](#calculation-of-the-votes)
+   * [Calculation of the distributed Fees](#calculation-of-the-distributed-fees)
+   * [Expert Tribunal](#expert-tribunal)
+   * [Double vote attacks](#double-vote-attacks)
+   * [Scalability](#scalability)
+   * [Majority Overtaking](#majority-overtaking)
+   * [The Tokenholder Tribunal as a Game](#the-tokenholder-tribunal-as-a-game)
+   * [Can I lose anything](#can-i-lose-anything)
+   * [Know Your Customer](#know-your-customer)
+   * [Preventing wrong voting](#preventing-wrong-voting)
+* [Ratings and Reviews](#ratings-and-reviews)
+   * [Overview](#overview)
+   * [Process](#process)
+   * [Reviews](#reviews)
+   * [Disputing unjustified ratings](#disputing-unjustified-ratings)
+   * [Skill ratings](#skill-ratings)
+   * [Fake reviews](#fake-reviews)
+* [Actions in a job](#actions-in-a-job)
+   * [Client Actions](#client-actions)
+   * [Freelancer Actions](#freelancer-actions)
+* [User Profile](#user-profile)
 
 
-
-* [Notes, References and Further Reading](#notes-references-and-further-reading)
-
-
-## Distributed Autonomous Job Market (DAJ)
+## Distributed Autonomous Job Market
 
 It is our belief that a completely self-regulatory system is the best solution for a Freelancer
 platform such as Blocklancer. Therefore, we have created a new form of job market: The
@@ -85,7 +93,7 @@ rating or bad rating will not be allowed to apply for your jobs.
 * Your application for a job offer will be ranked above non-premium applicants.
 * Get early access to new features.
 
-### Participate in the Tokenholder Tribunal (THT)
+### Participate in the Tokenholder Tribunal
 
 Every Tokenholder, who holds Lancer Tokens longer than 1 month, is allowed to participate in
 the Tokenholder Tribunal. After the ICO, everyone who participated in the pre-sale or ICO is
@@ -242,14 +250,14 @@ Badge achievementsystem will be similar to those on many forums today (e.g. Stac
 Where the Tokenholders receive badges for certain achievements (e.g. first vote, ten
 consecutive correct votes).
 
-### Can I lose anything?
+### Can I lose anything
 
 You can’t have less than zero vote shares and thus you can’t lose anything by voting. With that
 we mean you can lose neither Ether nor Lancer. By voting on disputes you can only receive, in
 exchange for the time you invested in making an educated and informed vote, a share of the
 platform fees.
 
-### Know Your Customer (KYC)
+### Know Your Customer
 
 Many transactional applications require up-front knowledge concerning certain aspects of a
 counterparty's identity.
